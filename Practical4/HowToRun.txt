@@ -1,0 +1,5 @@
+STEPS TO RUN
+1. Start ActiveMQ Broker: activemq start
+2 .Run Subscriber first: java SimpleSubscriber
+Output: Waiting for message...
+Then run Publisher: java SimplePublisher

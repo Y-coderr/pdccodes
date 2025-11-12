@@ -1,0 +1,5 @@
+STEPS TO RUN THE PROGRAM
+1. Compile all Java files :- javac HelloApp/*.java HelloServer.java HelloClient.java
+2. Start the ORB Naming Service :- tnameserv -ORBInitialPort 1050
+3. Run the Server :- java HelloServer -ORBInitialPort 1050 -ORBInitialHost localhost
+4. Run the Client :- java HelloClient -ORBInitialPort 1050 -ORBInitialHost localhost

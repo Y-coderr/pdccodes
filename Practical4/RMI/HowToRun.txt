@@ -1,0 +1,4 @@
+1. javac *.java
+2. start rmiregistry
+3. java RegisterMe
+4. java AddClient
